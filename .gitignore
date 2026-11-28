@@ -1,0 +1,20 @@
+#Build Ourput
+target/
+out/
+build/
+
+#IntelliJ
+.idea/
+*.iml
+
+#Secrets -never commit
+.env
+*.env
+
+#Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+#Keep the maven wrapper jar
+!.mvn/wrapper/maven-wrapper.jar
